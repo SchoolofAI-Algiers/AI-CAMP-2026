@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+submission*.csv
+# private challenge material
+authors/
+build/
+raw/
+private/
+reports/
+solution*.csv
+dev.csv
+SEED.txt
+release_seed.txt
+data/_private/
