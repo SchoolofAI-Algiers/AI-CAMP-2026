@@ -1,95 +1,83 @@
 # 🧙 Introduction to Unsupervised Learning
 
-\<p align="center">   \<strong>School of AI Algiers · AI Camp 2026 · Online Phase\</strong>   \<br/>   \<em>Session 08 — Finding patterns when there are no labels.\</em> \</p>
+**School of AI Algiers · AI Camp 2026 · Online Phase**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI%20Camp-2026-6C63FF?style=for-the-badge](https://img.shields.io/badge/AI%20Camp-2026-6C63FF?style=for-the-badge)" alt="AI Camp 2026"/>   \<img src="[https://img.shields.io/badge/Phase-Online-2496ED?style=for-the-badge](https://img.shields.io/badge/Phase-Online-2496ED?style=for-the-badge)" alt="Online Phase"/>   \<img src="[https://img.shields.io/badge/Session-08-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Session-08-8A2BE2?style=for-the-badge)" alt="Session 08"/>   \<img src="[https://img.shields.io/badge/Level-Beginner-2EA44F?style=for-the-badge](https://img.shields.io/badge/Level-Beginner-2EA44F?style=for-the-badge)" alt="Beginner"/> \</p>
+*Session 08 — Finding patterns when there are no labels.*
 
-Welcome, Wizards! 🪄
-
-In this session of **AI Camp 2026**, we explore one of the fundamental paradigms of Machine Learning: **Unsupervised Learning**.
-
-Unlike supervised learning, where models learn from labeled examples, unsupervised learning deals with data that has no predefined answers. The challenge? Discovering its hidden structure, identifying meaningful patterns, and extracting useful information.
-
-This session introduces some of the most important techniques used to do exactly that.
+![AI Camp](https://img.shields.io/badge/AI%20Camp-2026-6C63FF?style=flat-square)
+![Online Phase](https://img.shields.io/badge/Phase-Online-2496ED?style=flat-square)
+![Session 08](https://img.shields.io/badge/Session-08-8A2BE2?style=flat-square)
+![Beginner](https://img.shields.io/badge/Level-Beginner-2EA44F?style=flat-square)
 
 ---
 
-## ✨ What You'll Explore
+## 📌 About this session
 
-| Topic                                     | What you'll discover                                                     |
-| :---------------------------------------- | :----------------------------------------------------------------------- |
-| 🔍 **Unsupervised Learning**              | What happens when our data has no labels?                                |
-| 🎯 **K-Means Clustering**                 | How can we group similar observations together?                          |
-| 📉 **Principal Component Analysis (PCA)** | How can we reduce dimensionality while preserving important information? |
-| 🚨 **Anomaly Detection**                  | How can we identify observations that don't belong?                      |
-| 🎬 **Recommender Systems**                | How can we discover preferences and make useful recommendations?         |
+Welcome, Wizards!
 
-## 📚 Learning Resources
+This session introduces **Unsupervised Learning**: a branch of machine learning in which models learn patterns and structure from data without relying on labelled examples.
 
-### 🎥 Session Videos
+Rather than being given the correct answer for every input, an unsupervised learning algorithm explores the data itself, discovering similarities, relationships, and unusual patterns.
 
-The videos below accompany the session and introduce its main concepts.
+Throughout this session, we explore several fundamental techniques and their practical applications:
 
-| Resource                                                                                           | Description                                            |
-| :------------------------------------------------------------------------------------------------- | :----------------------------------------------------- |
-| [▶️ Introduction to Unsupervised Learning](Videos/Introduction%20to%20Unsupervised%20Learning.mp4) | An introduction to the unsupervised learning paradigm. |
-| [▶️ K-Means](Videos/KMeans.mp4)                                                                    | Discovering clusters through K-Means.                  |
-| [▶️ Principal Component Analysis](Videos/PCA.mp4)                                                  | Understanding dimensionality reduction with PCA.       |
-| [▶️ Anomaly Detection](Videos/AnomalyDetection.mp4)                                                | Identifying unusual patterns in data.                  |
-| [▶️ Recommender Systems](Videos/Recommenders.mp4)                                                  | Exploring recommendation methods.                      |
+- **Introduction to Unsupervised Learning** — understanding the difference between supervised and unsupervised learning, and when each approach is useful.
+- **K-Means Clustering** — grouping observations into clusters based on their similarity.
+- **Principal Component Analysis (PCA)** — reducing dimensionality while retaining as much information as possible.
+- **Anomaly Detection** — identifying observations that differ significantly from the expected patterns.
+- **Recommender Systems** — understanding how machine learning can help suggest relevant items to users.
+
+## 📚 Learning materials
+
+The session materials include explanatory videos and a hands-on mini challenge.
+
+### 🎥 Video lectures
+
+| Topic | Resource |
+|---|---|
+| Introduction to Unsupervised Learning | [Watch the video](Videos/Introduction%20to%20Unsupervised%20Learning.mp4) |
+| K-Means Clustering | [Watch the video](Videos/KMeans.mp4) |
+| Principal Component Analysis (PCA) | [Watch the video](Videos/PCA.mp4) |
+| Anomaly Detection | [Watch the video](Videos/AnomalyDetection.mp4) |
+| Recommender Systems | [Watch the video](Videos/Recommenders.mp4) |
 
 ### 🧪 Mini Challenge — Gene Expression Analysis
 
-Ready to put the concepts into practice?
+Put your knowledge into practice with a mini challenge based on **gene expression data**.
 
-In this mini challenge, you'll work with gene expression data and apply two important unsupervised learning techniques:
+The assignment explores how unsupervised learning techniques can be applied to high-dimensional biological data. You will work with K-Means and PCA to investigate the structure of the dataset and examine how dimensionality reduction affects clustering.
 
-- **K-Means:** discover groups of similar gene expression profiles.
-- **PCA:** reduce the dimensionality of the data and explore its structure.
+**Notebook:** [Gene Expression — K-Means & PCA Assignment](Mini%20Challenge/Gene_Expression_KMeans_PCA_Assignment.ipynb)
 
-The challenge is designed to help you connect the mathematical ideas to an actual data analysis workflow.
+The challenge is an opportunity to experiment, interpret results, and think critically about what clustering algorithms can — and cannot — tell us.
 
-\<p align="center">   \<a href="Mini%20Challenge/Gene_Expression_KMeans_PCA_Assignment.ipynb">     \<img src="[https://img.shields.io/badge/🚀%20Open%20the%20Mini%20Challenge-6C63FF?style=for-the-badge](https://img.shields.io/badge/🚀%20Open%20the%20Mini%20Challenge-6C63FF?style=for-the-badge)" alt="Open Mini Challenge"/>   \</a> \</p>
+## 🚀 Getting started with Google Colab
 
-**Notebook:** [`Gene_Expression_KMeans_PCA_Assignment.ipynb`](Mini%20Challenge/Gene_Expression_KMeans_PCA_Assignment.ipynb)
+The notebooks are designed to be run in **Google Colab**, so you do not need to install Python or configure a local development environment.
 
----
+1. Open the notebook linked above.
+2. Download the `.ipynb` file from GitHub using the download option.
+3. Open [Google Colab](https://colab.research.google.com/).
+4. Select **File → Upload notebook** and upload the downloaded file.
+5. Run the notebook cells sequentially, following the instructions and completing the exercises.
 
-## 🧭 Suggested Learning Path
+The video lectures can be opened directly from the repository using the links in the learning materials section.
 
-1. Start with the introduction to unsupervised learning.
-2. Explore K-Means and understand how clustering works.
-3. Move on to PCA and discover why dimensionality reduction matters.
-4. Learn how anomaly detection and recommender systems apply these ideas.
-5. Finish with the Gene Expression mini challenge.
+> **Tip:** You can save a copy of your notebook to Google Drive so that your progress is preserved.
 
-Don't just watch the videos — pause, experiment, and question what the algorithms are actually doing.
+## 🎯 What you should take away
 
----
+By the end of this session, you should be able to:
 
-## 🚀 Getting Started — Google Colab
-
-No local setup required! We'll use **Google Colab** to run the notebooks directly in your browser.
-
-### Running the Mini Challenge
-
-1. Open the [Gene Expression Mini Challenge](Mini%20Challenge/Gene_Expression_KMeans_PCA_Assignment.ipynb).
-2. Download the notebook using the download icon, or open it in Google Colab.
-3. In Colab, go to **File → Upload notebook** if you downloaded it first.
-4. Once loaded, execute the cells sequentially using `Shift + Enter` or **Runtime → Run all**.
-
-### Running the Session Videos
-
-The videos are available directly in the `Videos/` folder. Open them from the repository to review the explanations alongside the practical notebook.
-
-> 💡 **Tip:** Colab provides a ready-to-use Python environment, so you can focus on understanding the algorithms rather than configuring your machine.
-
-**[Open Google Colab](https://colab.research.google.com/)**
+- Explain the difference between supervised and unsupervised learning.
+- Understand the intuition behind K-Means and how clustering works.
+- Describe PCA and why dimensionality reduction is useful.
+- Recognize common applications of anomaly detection.
+- Understand the basic idea behind recommender systems.
+- Apply K-Means and PCA to explore a real-world dataset.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🪄 Keep exploring. Keep experimenting. Keep learning.\</strong>
-&#x20; \<br/>
-&#x20; \<em>School of AI Algiers — Turning curious Wizards into builders.\</em>
-\</p>
+### 🪄 Keep exploring. Keep experimenting. Keep learning.
+
+*School of AI Algiers — Turning curious Wizards into builders.*
